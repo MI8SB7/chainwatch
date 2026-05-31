@@ -1,0 +1,88 @@
+import { Network } from '@/types';
+
+export const NETWORKS: Record<string, Network> = {
+  ethereum: {
+    id: 'ethereum',
+    name: 'Ethereum',
+    chainId: 1,
+    symbol: 'ETH',
+    rpcUrl: 'https://eth-mainnet.g.alchemy.com/v2',
+    explorerUrl: 'https://etherscan.io',
+    color: '#627EEA',
+    alchemyNetwork: 'eth-mainnet',
+  },
+  base: {
+    id: 'base',
+    name: 'Base',
+    chainId: 8453,
+    symbol: 'ETH',
+    rpcUrl: 'https://base-mainnet.g.alchemy.com/v2',
+    explorerUrl: 'https://basescan.org',
+    color: '#0052FF',
+    alchemyNetwork: 'base-mainnet',
+  },
+  arbitrum: {
+    id: 'arbitrum',
+    name: 'Arbitrum',
+    chainId: 42161,
+    symbol: 'ETH',
+    rpcUrl: 'https://arb-mainnet.g.alchemy.com/v2',
+    explorerUrl: 'https://arbiscan.io',
+    color: '#28A0F0',
+    alchemyNetwork: 'arb-mainnet',
+  },
+  optimism: {
+    id: 'optimism',
+    name: 'Optimism',
+    chainId: 10,
+    symbol: 'ETH',
+    rpcUrl: 'https://opt-mainnet.g.alchemy.com/v2',
+    explorerUrl: 'https://optimistic.etherscan.io',
+    color: '#FF0420',
+    alchemyNetwork: 'opt-mainnet',
+  },
+  polygon: {
+    id: 'polygon',
+    name: 'Polygon',
+    chainId: 137,
+    symbol: 'MATIC',
+    rpcUrl: 'https://polygon-mainnet.g.alchemy.com/v2',
+    explorerUrl: 'https://polygonscan.com',
+    color: '#8247E5',
+    alchemyNetwork: 'polygon-mainnet',
+  },
+  bsc: {
+    id: 'bsc',
+    name: 'BNB Chain',
+    chainId: 56,
+    symbol: 'BNB',
+    rpcUrl: 'https://bnb-mainnet.g.alchemy.com/v2',
+    explorerUrl: 'https://bscscan.com',
+    color: '#F3BA2F',
+    alchemyNetwork: 'bnb-mainnet',
+  },
+  avalanche: {
+    id: 'avalanche',
+    name: 'Avalanche',
+    chainId: 43114,
+    symbol: 'AVAX',
+    rpcUrl: 'https://avax-mainnet.g.alchemy.com/v2',
+    explorerUrl: 'https://snowtrace.io',
+    color: '#E84142',
+    alchemyNetwork: 'avax-mainnet',
+  },
+  solana: {
+    id: 'solana',
+    name: 'Solana',
+    chainId: 101,
+    symbol: 'SOL',
+    rpcUrl: 'https://solana-mainnet.g.alchemy.com/v2',
+    explorerUrl: 'https://solscan.io',
+    color: '#14F195',
+    alchemyNetwork: 'solana-mainnet',
+  },
+};
+
+export const DEFAULT_NETWORK = 'ethereum';
+
+export const NETWORK_LIST = Object.values(NETWORKS);
